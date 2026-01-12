@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 643c4385476e90d409894ff5357db22b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - meshChild: {fileID: 2383664717849821932, guid: 8fc3f914ab11fb4428f8159bfb084268, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
